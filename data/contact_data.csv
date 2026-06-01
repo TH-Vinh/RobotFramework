@@ -1,0 +1,4 @@
+*** Test Cases ***,[Tags],${id},${name},${email},${message},${expected}
+TC46 - Open Contact Page,tc45,TC45,Nguyen a,nguyena@gmail.com,Hello,Get In Touch
+TC47 - Submit Contact Form,tc46,TC46,Nguyen a,nguyena@gmail.com,This is a test message,Success! Your details have been submitted successfully.
+TC48 - Empty Message,tc47,TC47,Nguyen a,nguyena@gmail.com,,Message is required

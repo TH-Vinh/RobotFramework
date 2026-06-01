@@ -1,0 +1,9 @@
+*** Test Cases ***,[Tags],${id},${search}
+TC19 - Open Products Page,tc19,TC19,
+TC20 - View Product Details,tc20,TC20,
+TC21 - Search Existing Product,tc21,TC21,Blue Top
+TC22 - Search Non Existing Product,tc22,TC22,abcdefxyz
+TC23 - Add Product To Cart,tc23,TC23,
+TC24 - Verify Product Information,tc24,TC24,
+TC25 - View Multiple Products,tc25,TC25,
+TC26 - Search Partial Product,tc26,TC26,Blue

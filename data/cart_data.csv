@@ -1,0 +1,9 @@
+*** Test Cases ***,[Tags],${id},${quantity}
+TC27 - Add Product To Cart,tc27,TC27,1
+TC28 - Add Multiple Products,tc28,TC28,2
+TC29 - Verify Product Price,tc29,TC29,1
+TC30 - Verify Product Quantity,tc30,TC30,1
+TC31 - Verify Product Total,tc31,TC31,1
+TC32 - Remove Product From Cart,tc32,TC32,1
+TC33 - Continue Shopping,tc33,TC33,1
+TC34 - View Cart From Header,tc34,TC34,1

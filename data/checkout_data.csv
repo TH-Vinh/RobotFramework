@@ -1,0 +1,12 @@
+*** Test Cases ***,[Tags],${id},${email},${password},${expected}
+TC35 - Proceed To Checkout,tc35,TC35,,,Checkout
+TC36 - Checkout As Logged User,tc36,TC36,student_auto@example.com,Password123,Address Details
+TC37 - Checkout Empty Cart,tc37,TC37,,,Cart is empty
+TC38 - Verify Billing Address,tc38,TC38,,,Address Details
+TC39 - Verify Order Summary,tc39,TC39,,,Review Your Order
+TC40 - Place Order Valid Card,tc40,TC40,,,Order Placed
+TC41 - Empty Card Name,tc41,TC41,,,Order should not be placed
+TC42 - Empty Card Number,tc42,TC42,,,Order should not be placed
+TC43 - Empty CVC,tc43,TC43,,,Order should not be placed
+TC44 - Empty Expiry Month,tc44,TC44,,,Order should not be placed
+TC45 - Checkout With Expired Card,tc45,TC45,,,Expired card should be rejected

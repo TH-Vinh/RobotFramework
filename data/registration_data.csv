@@ -1,0 +1,9 @@
+*** Test Cases ***,[Tags],${tc_id},${function},${title},${name},${email},${password},${expected}
+TC03 - Open Signup Login Page,tc03,TC03,Register,Open signup and login page successfully,Nguyen A,nguyena@example.com,Password123,New User Signup
+TC04 - Register New User Successfully,tc04,TC04,Register,Register new user successfully,Nguyen B,,Password123,Account Created
+TC05 - Register With Existing Email,tc05,TC05,Register,Register with existing email,Nguyen C,student_auto@example.com,Password123,Email Address already exist
+TC06 - Signup With Empty Name,tc06,TC06,Register,Signup with empty name,,newuser@example.com,Password123,Stay on signup page
+TC07 - Signup With Empty Email,tc07,TC07,Register,Signup with empty email,Test User,,Password123,Stay on signup page
+TC08 - Signup With Invalid Email Format,tc08,TC08,Register,Signup with invalid email format,Test User,abc123,Password123,Invalid email format
+TC09 - Fill Full Account Information Form,tc09,TC09,Register,Fill full account information form,Complete Test,,Password123,Enter Account Information
+TC10 - Delete Account After Successful Registration,tc10,TC10,Register,Delete account after successful registration,Delete Test,,Password123,Account Deleted

@@ -1,0 +1,9 @@
+*** Test Cases ***,[Tags],${id},${email},${password},${expected}
+TC11 - Login With Valid Credentials,tc11,TC11,student_auto@example.com,Password123,Logged in as
+TC12 - Login With Invalid Password,tc12,TC12,student_auto@example.com,Wrong123,Your email or password is incorrect!
+TC13 - Login With Invalid Email,tc13,TC13,wrong@gmail.com,Password123,Your email or password is incorrect!
+TC14 - Login With Empty Email,tc14,TC14,,Password123,Login to your account
+TC15 - Login With Empty Password,tc15,TC15,student_auto@example.com,,Login to your account
+TC16 - Logout Successfully,tc16,TC16,student_auto@example.com,Password123,Login to your account
+TC17 - Login With Invalid Email Format,tc17,TC17,abc123,Password123,Login to your account
+TC18 - Verify Login Page Display,tc18,TC18,,,Login to your account

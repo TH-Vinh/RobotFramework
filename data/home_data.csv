@@ -1,0 +1,3 @@
+*** Test Cases ***,[Tags],${id},${title},${expected}
+TC01 - Open Home Page Successfully,tc01,TC01,Open home page successfully,Automation
+TC02 - Verify Navigation Menu Visible,tc02,TC02,Verify navigation menu visible,Products

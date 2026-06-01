@@ -1,0 +1,4 @@
+*** Test Cases ***,[Tags],${id},${email},${password},${expected}
+TC49 - Logout Successfully,tc48,TC48,student_auto@example.com,Password123,Login to your account
+TC50 - Verify Login Link After Logout,tc49,TC49,student_auto@example.com,Password123,Signup / Login
+TC51 - Access Logout URL Without Login,tc50,TC50,,,Login to your account
